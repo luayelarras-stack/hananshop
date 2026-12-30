@@ -1,0 +1,94 @@
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap');
+#hs{--t:#102a26;--m:#eee8dc;--c:#a8874a;--k:#1d211f;background:#faf8f3;color:var(--k);font:300 16px/1.7 Jost,system-ui,sans-serif}
+#hs *{box-sizing:border-box;margin:0;padding:0}
+#hs h1,#hs h2,#hs h3,#hs .logo{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.1;color:inherit}
+#hs .w{max-width:1080px;margin:auto;padding:0 20px}
+#hs nav{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px;flex-wrap:wrap;gap:10px}
+#hs .logo{font-size:26px;font-weight:500;color:var(--t)}
+#hs a{color:var(--t)}
+#hs .hero{background:var(--t);color:#fff;padding:56px 0}
+#hs .hero .w{display:flex;gap:40px;align-items:center;flex-wrap:wrap}
+#hs .hero .x{flex:1 1 320px}
+#hs h1{font-size:clamp(36px,6vw,62px);font-weight:500;margin-bottom:16px}
+#hs .btn{display:inline-block;background:#fff;color:var(--t);padding:13px 22px;border-radius:6px;font-weight:700;text-decoration:none;margin-top:24px}
+#hs .pocket{width:240px;height:210px;margin:40px auto 0;position:relative;background:var(--m);border-radius:6px 6px 70px 70px;border-top:12px solid #b9ded4}
+#hs .pocket i{position:absolute;bottom:100%;width:18px;height:64px;border-radius:9px 9px 0 0;background:var(--c);left:36px;margin-bottom:12px}
+#hs .pocket i+i{left:66px;height:44px;background:#f4c542}
+#hs .pocket span{position:absolute;inset:70px 0 0;text-align:center;color:var(--t);font:800 24px 'Cormorant Garamond',sans-serif}
+#hs h2{font-size:32px;margin:52px 0 22px}
+#hs .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:28px 20px}
+#hs article{display:flex;flex-direction:column;gap:8px}
+#hs .ph{aspect-ratio:1;background:var(--m);border-radius:6px;display:grid;place-items:center;font-size:64px}
+#hs .buy{display:flex;justify-content:space-between;margin-top:auto}
+#hs footer{margin-top:56px;background:var(--m);padding:32px 0}
+#hs .hero{padding:96px 0}
+#hs .btn{background:#c6a664;color:#102a26;border-radius:0;font-weight:500;padding:15px 34px}
+#hs nav{border-bottom:1px solid #d9cfba}
+#hs .logo{font-size:32px;letter-spacing:.04em}
+#hs h2{font-size:40px;text-align:center;margin:80px 0 40px}
+#hs h3{font-size:23px;font-weight:600}
+#hs .grid{gap:56px 28px}
+#hs .ph{aspect-ratio:4/5;border-radius:0;overflow:hidden}
+#hs .ph img{width:100%;height:100%;object-fit:cover}
+#hs .buy b{font-weight:500}
+#hs .frame{width:260px;height:320px;margin:auto;border:1px solid #c6a664;padding:12px}
+#hs .frame div{height:100%;display:grid;place-items:center;font:500 110px 'Cormorant Garamond',serif;color:#c6a664}
+#hs footer{margin-top:96px}
+@import url('https://fonts.googleapis.com/css2?family=display=swap');
+#hs .logo{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;letter-spacing:0}#hs h1,#hs h2{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500}
+#hs .logo{font-size:46px}#hs h1{font-size:clamp(46px,7vw,74px)}#hs h2{font-size:42px}
+#hs button{font:inherit;cursor:pointer;background:none;border:1px solid #a8874a;color:#102a26;padding:6px 14px}
+#hs .add{background:#102a26;color:#fff;padding:11px}
+#hs #bag{position:fixed;inset:0;background:rgba(16,42,38,.5);z-index:999}
+#hs [hidden]{display:none!important}
+#hs .panel{position:absolute;inset:0 0 0 auto;width:min(380px,100%);background:#faf8f3;padding:28px;overflow:auto;display:flex;flex-direction:column;gap:16px}
+#hs .line{display:flex;justify-content:space-between;gap:10px;margin-bottom:14px}
+#hs details{border-bottom:1px solid #d9cfba;padding:16px 0}#hs summary{cursor:pointer;font-weight:500}#hs details p{margin-top:10px}
+#hs footer{padding:8px 0 40px}#hs footer .logo{text-align:center;margin-top:36px}
+#hs [data-open]{position:relative;border:0;padding:6px;vertical-align:middle}#hs [data-count]{position:absolute;right:-2px;bottom:2px;min-width:15px;height:15px;border-radius:8px;background:#102a26;color:#fff;font-size:10px;line-height:15px;text-align:center}
+#hs{scroll-behavior:smooth}
+#hs .bar{background:#0b1f1b;color:#e9dcc0;text-align:center;padding:8px 16px;font-size:13px}
+#hs nav{position:sticky;top:0;z-index:50;background:#faf8f3;max-width:none;padding:10px max(20px,calc((100% - 1040px)/2))}
+#hs .hero{background:linear-gradient(120deg,#102a26 60%,#1d4038);padding:clamp(56px,9vw,128px) 0}
+#hs .hero .w{gap:64px}#hs .hero p{font-size:18px;max-width:40ch;color:#e6e2d6}
+#hs .frame{width:min(360px,100%);height:440px;border-radius:180px 180px 0 0}
+#hs .frame div{border-radius:170px 170px 0 0}
+#hs .trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));text-align:center;padding-top:32px;padding-bottom:32px;gap:24px;border-bottom:1px solid #d9cfba;font-size:14px}
+#hs .trust b{display:block;font:italic 500 23px 'Cormorant Garamond',serif}
+#hs .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:56px 32px}
+#hs article{text-align:center;gap:10px}#hs .buy{justify-content:center;font-size:18px}
+#hs .ph img{transition:transform .6s}#hs article:hover img{transform:scale(1.05)}
+#hs .add{border-color:#102a26;text-transform:none;transition:background .3s,color .3s}#hs .add:hover{background:#c6a664;color:#102a26}
+#hs a:focus-visible,#hs button:focus-visible,#hs summary:focus-visible{outline:2px solid #a8874a;outline-offset:3px}
+#hs .story{background:#eee8dc;margin-top:96px;padding:24px 0 80px;text-align:center}#hs .story p{max-width:52ch;margin:auto;font-size:19px}
+#hs .faq{max-width:760px}
+@media(prefers-reduced-motion:reduce){#hs *{transition:none!important;scroll-behavior:auto}}
+@media(max-width:600px){#hs .frame{height:340px}#hs h2{margin:56px 0 28px}}
+</style>
+<div id="hs"><div class="bar">Envío gratis a partir de 50 € en España peninsular</div>
+<nav class="w"><div class="logo">hananshop<svg viewBox="0 0 24 22" width="22" height="20" aria-hidden="true" style="margin-left:8px;vertical-align:middle"><path fill="#2e9e5b" d="M12 21C5 15 1 11.5 1 6.8 1 3.6 3.4 1 6.5 1 8.8 1 11 2.500 12 4.6 13 2.500 15.200 1 17.500 1 20.600 1 23 3.600 23 6.800 23 11.500 19 15 12 21Z"/></svg></div><span><a href="#top-ventas">Colección</a> &nbsp; <button type="button" data-open aria-label="Abrir el carrito"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="13" rx="3"/><path d="M8.800 8V6.800a3.200 3.200 0 0 1 6.400 0V8"/></svg><span data-count>0</span></button></span></nav>
+<header class="hero"><div class="w"><div class="x"><h1>La elegancia de cuidar</h1><p>Instrumental seleccionado para enfermeras y estudiantes de enfermería.</p><a class="btn" href="#top-ventas">Descubrir la colección</a></div><div class="frame"><div style="overflow:hidden"><img src="https://images.pexels.com/photos/16204178/pexels-photo-16204178.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="" style="width:100%;height:100%;object-fit:cover"></div></div></div></header>
+<section class="trust w"><div><b>Envío en 3 a 7 días</b>Gratis desde 50 €</div><div><b>14 días para desistir</b>Desde que recibes tu pedido</div><div><b>3 años de garantía</b>En todos los productos nuevos</div></section><main class="w" id="top-ventas"><h2>La colección</h2><div class="grid"><article><div class="ph"><img src="https://images.pexels.com/photos/16204178/pexels-photo-16204178.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Fonendoscopio clásico" loading="lazy"></div><h3>Fonendoscopio clásico</h3><p>Para la auscultación diaria.</p><div class="buy"><b>29,95 €</b></div><button type="button" class="add" data-add="Fonendoscopio clásico" data-price="2995" data-id="">Añadir a la cesta</button></article><article><div class="ph"><img src="https://images.pexels.com/photos/6398985/pexels-photo-6398985.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Fonendoscopio negro y cromo" loading="lazy"></div><h3>Fonendoscopio negro y cromo</h3><p>Acabado sobrio en negro y metal.</p><div class="buy"><b>34,95 €</b></div><button type="button" class="add" data-add="Fonendoscopio negro y cromo" data-price="3495" data-id="">Añadir a la cesta</button></article><article><div class="ph"><img src="https://images.pexels.com/photos/7580291/pexels-photo-7580291.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Pulsioxímetro de dedo" loading="lazy"></div><h3>Pulsioxímetro de dedo</h3><p>Saturación y pulso de un vistazo.</p><div class="buy"><b>19,95 €</b></div><button type="button" class="add" data-add="Pulsioxímetro de dedo" data-price="1995" data-id="">Añadir a la cesta</button></article></div></main><section class="story"><div class="w"><h2>Pensado para cada turno</h2><p>Una selección corta y cuidada de instrumental para enfermeras y estudiantes. Pocas piezas, elegidas para acompañarte en el trabajo diario.</p></div></section><section class="w faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cuál elijo si estoy empezando?</summary><p>El fonendoscopio clásico es una opción sencilla para prácticas. Si tu centro pide unas características concretas, escríbenos antes de comprar.</p></details><details><summary>¿Puedo regalarlo?</summary><p>Sí. Si el envío va a otra persona, indica su dirección al finalizar la compra.</p></details><details><summary>¿Y si no me convence?</summary><p>Tienes 14 días desde que lo recibes para desistir. Consulta las condiciones al final de la página.</p></details></section>
+<footer><div class="w"><h2>Información y condiciones</h2><details><summary>Envíos</summary><p>Enviamos a España peninsular. Plazo estimado: de 3 a 7 días laborables. Coste: 4,95 €, gratis a partir de 50 €. Para Baleares, Canarias, Ceuta, Melilla u otros países, escríbenos antes de comprar.</p></details><details><summary>Devoluciones y desistimiento</summary><p>Tienes 14 días naturales desde que recibes el pedido para desistir sin dar motivos. Escribe a [EMAIL]. Desde ese aviso tienes 14 días para devolver el producto; el coste del envío de devolución corre a tu cargo. Reembolsamos el pago, incluido el envío estándar inicial, en un máximo de 14 días desde tu aviso, y podemos esperar a recibir el producto o la prueba de envío.<br><br><b>Modelo:</b> A [NOMBRE O RAZÓN SOCIAL], [DIRECCIÓN], [EMAIL]: desisto de la compra del producto ___, pedido ___, recibido el ___. Nombre, dirección, fecha y firma (si es en papel).</p></details><details><summary>Garantía</summary><p>Todos los productos nuevos tienen 3 años de garantía legal desde la entrega. Si algo falla, escríbenos y lo repararemos o sustituiremos, o te haremos una rebaja o reembolso según corresponda, sin coste para ti.</p></details><details><summary>Condiciones de venta</summary><p>Los precios están en euros e incluyen IVA. Antes de pagar verás el total con envío. El contrato se formaliza al confirmarse el pedido y recibirás un correo con sus datos.</p></details><details><summary>Privacidad y cookies</summary><p>Responsable: [NOMBRE O RAZÓN SOCIAL]. Usamos tus datos para gestionar pedidos y atender consultas, y para cumplir obligaciones legales. Solo los compartimos con quienes intervienen en el pedido (plataforma, pago y transporte). Puedes pedir acceso, rectificación, supresión, oposición, limitación o portabilidad en [EMAIL], y reclamar ante la AEPD. Las cookies no necesarias solo se activan con tu consentimiento.</p></details><details><summary>Aviso legal y contacto</summary><p>Titular: [NOMBRE O RAZÓN SOCIAL]. NIF: [NIF]. Domicilio: [DIRECCIÓN]. Correo: [EMAIL]. Teléfono: [TELÉFONO]. Disponemos de hojas de reclamaciones.</p></details><p class="logo">hananshop<svg viewBox="0 0 24 22" width="22" height="20" aria-hidden="true" style="margin-left:8px;vertical-align:middle"><path fill="#2e9e5b" d="M12 21C5 15 1 11.5 1 6.8 1 3.6 3.4 1 6.5 1 8.8 1 11 2.500 12 4.6 13 2.500 15.200 1 17.500 1 20.600 1 23 3.600 23 6.800 23 11.500 19 15 12 21Z"/></svg></p></div></footer><div id="bag" hidden><div class="panel" role="dialog" aria-label="Tu cesta"><button type="button" data-close>Cerrar</button><h3>Tu cesta</h3><p data-ship></p><div data-lines></div><p data-total></p><a class="btn" href="/checkout">Finalizar compra</a></div></div>
+<script>(function(){
+var r=document.getElementById("hs"),bag=r.querySelector("#bag"),live=!!window.Shopify,items=[];
+var eur=function(c){return(c/100).toFixed(2).replace(".",",")+" €"};
+function draw(){var n=0,t=0,box=bag.querySelector("[data-lines]");box.textContent="";
+items.forEach(function(i){n+=i.quantity;t+=i.price*i.quantity;var d=document.createElement("div");d.className="line";
+var s=document.createElement("span");s.textContent=i.title+" · "+eur(i.price*i.quantity);d.appendChild(s);
+var q=document.createElement("span");[["−",-1],["+",1]].forEach(function(x){var b=document.createElement("button");b.type="button";b.textContent=x[0];b.setAttribute("aria-label",x[1]>0?"Añadir uno":"Quitar uno");b.onclick=function(){change(i,i.quantity+x[1])};q.appendChild(b);if(x[1]<0)q.appendChild(document.createTextNode(" "+i.quantity+" "))});d.appendChild(q);box.appendChild(d)});
+r.querySelector("[data-count]").textContent=n;
+bag.querySelector("[data-ship]").textContent=!n?"Tu cesta está vacía.":t>=5000?"Tienes envío gratis.":"Te faltan "+eur(5000-t)+" para el envío gratis.";
+bag.querySelector("[data-total]").textContent=n?"Subtotal: "+eur(t):"";bag.querySelector(".btn").hidden=!n}
+function api(u,b){return fetch(u,b?{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)}:{}).then(function(x){if(!x.ok)throw 0;return x.json()})}
+function load(){return api("/cart.js").then(function(c){items=c.items;draw()})}
+function fail(){bag.querySelector("[data-ship]").textContent="No se ha podido actualizar la cesta. Inténtalo de nuevo."}
+function change(i,q){if(live)api("/cart/change.js",{id:i.key,quantity:q}).then(load).catch(fail);else{i.quantity=q;items=items.filter(function(x){return x.quantity>0});draw()}}
+r.querySelectorAll("[data-add]").forEach(function(b){b.onclick=function(){bag.hidden=false;
+if(live){if(!b.dataset.id){bag.querySelector("[data-ship]").textContent="Este producto aún no está disponible.";return}api("/cart/add.js",{id:+b.dataset.id,quantity:1}).then(load).catch(fail)}
+else{var i=items.find(function(x){return x.title===b.dataset.add});if(i)i.quantity++;else items.push({title:b.dataset.add,price:+b.dataset.price,quantity:1});draw()}}});
+r.querySelector("[data-open]").onclick=function(){bag.hidden=false};bag.querySelector("[data-close]").onclick=function(){bag.hidden=true};
+draw();if(live)load().catch(fail)})();</script>
+</div>
